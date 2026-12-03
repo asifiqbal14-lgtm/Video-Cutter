@@ -38,8 +38,8 @@ button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,inpu
   <label id="drop" class="dropzone"><span id="fileName">Choose a video or drop it here</span><input id="file" type="file" accept="video/*,.mkv" hidden></label>
   <video id="player" controls playsinline hidden></video>
   <div class="row">
-    <div class="field"><label for="start">Start time</label><input type="text" id="start" placeholder="00:15 or 1:29" inputmode="decimal"><div class="time-actions"><button class="secondary-btn" id="startNow" type="button">Use current player time</button></div></div>
-    <div class="field"><label for="end">End time</label><input type="text" id="end" placeholder="01:05 or 2:24" inputmode="decimal"><div class="time-actions"><button class="secondary-btn" id="endNow" type="button">Use current player time</button></div></div>
+    <div class="field"><label for="start">Start time</label><input type="text" id="start" placeholder="00:15 or 1:29" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="time-actions"><button class="secondary-btn" id="startNow" type="button">Use current player time</button></div></div>
+    <div class="field"><label for="end">End time</label><input type="text" id="end" placeholder="01:05 or 2:24" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false"><div class="time-actions"><button class="secondary-btn" id="endNow" type="button">Use current player time</button></div></div>
   </div>
   <div id="len" aria-live="polite"></div>
   <button id="go" class="primary-btn" type="button">✂ Cut clip &amp; extract MP3</button>

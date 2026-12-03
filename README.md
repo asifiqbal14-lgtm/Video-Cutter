@@ -46,3 +46,7 @@ The supplied HTML includes bundled Mediabunny code and an MP3 encoder. Its embed
 ## Privacy and copyright
 
 This app performs media processing locally in your browser. It does not bypass DRM or access controls. Only edit or share videos, music, images, and other media that you own or are authorized to use.
+
+## Mobile time input
+
+- Start and end time fields use the full text keyboard on mobile, so the colon in timestamps such as `01:29` is available.
