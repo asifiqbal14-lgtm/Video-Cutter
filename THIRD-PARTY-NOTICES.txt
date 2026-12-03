@@ -1,0 +1,8 @@
+Third-party components bundled in index.html
+
+Mediabunny: Copyright (c) 2026-present, Vanilagy and contributors. Mozilla Public License 2.0 (MPL-2.0). https://www.mozilla.org/en-US/MPL/2.0/
+Project: https://mediabunny.dev/
+
+MP3 encoding includes LAME. The supplied HTML identifies LAME as LGPL. See https://www.mp3dev.org/ and the applicable LGPL license text for the bundled build.
+
+The original inline copyright and license comments have been preserved in index.html.
